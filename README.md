@@ -49,31 +49,30 @@ Diseño e Impresión 3D: Fusion 360, GrabCAD.
 
 Roadmap (Hoja de Ruta)
 
-$$x$$
 
  Definición de la Arquitectura Física (Sistema Híbrido).
 
-$$$$
+
 
  Definición de la Lista de Materiales (BOM) para el prototipo de hardware.
 
-$$$$
+
 
  Modelado 3D del armazón y soportes.
 
-$$$$
+
 
  Desarrollo del pipeline de extracción de datos con MediaPipe.
 
-$$$$
+
 
  Entrenamiento del modelo base con muestras de LSM.
 
-$$$$
+
 
  Integración de comunicación Bluetooth entre Lentes y Smartphone.
 
-$$$$
+
 
  Redacción y publicación de Artículo Científico.
 
