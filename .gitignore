@@ -1,4 +1,7 @@
+.venv/
 venv/
-dataset/
 __pycache__/
+*.pyc
+dataset/
+*.npy
 .DS_Store
